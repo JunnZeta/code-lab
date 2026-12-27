@@ -1,0 +1,10 @@
+﻿# Ignorer les PDF et archives lourdes (déjà sur NotebookLM)
+*.pdf
+*.zip
+*.tar.gz
+
+# Ignorer les fichiers temporaires Python et VS Code
+__pycache__/
+*.pyc
+.venv/
+.vscode/
